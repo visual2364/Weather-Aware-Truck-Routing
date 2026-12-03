@@ -1,0 +1,39 @@
+# Python & Django
+*.pyc
+__pycache__/
+*.py[cod]
+*.sqlite3
+db.sqlite3
+backend/.venv/
+.venv/
+venv/
+staticfiles/
+media/
+
+# Node & Vite
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# Environment files
+.env
+backend/.env
+frontend/.env
+
+# Testing & logs
+.coverage
+htmlcov/
+.pytest_cache/
+*.log
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Additional exclusions
+.env.*
+!.env.example
+*.tsbuildinfo
+dist/
